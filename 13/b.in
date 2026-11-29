@@ -1,0 +1,499 @@
+hands 8:10:22
+direction CW:CCW:CW
+current 7:8:21
+move 2620:4083:2842
+
+hands 4:14:22
+direction CCW:CW:CW
+current 1:12:9
+move 3742:2021:3931
+
+hands 9:10:21
+direction CCW:CCW:CW
+current 4:2:4
+move 3337:2100:2083
+
+hands 8:12:20
+direction CW:CW:CW
+current 1:4:10
+move 3353:2854:3307
+
+hands 9:13:18
+direction CW:CW:CW
+current 1:2:12
+move 2826:2862:2945
+
+hands 4:13:23
+direction CCW:CW:CCW
+current 1:5:22
+move 2688:2119:2587
+
+hands 4:6:30
+direction CCW:CCW:CW
+current 1:2:22
+move 3859:3576:3000
+
+hands 8:4:28
+direction CCW:CW:CCW
+current 3:0:4
+move 3559:2415:3448
+
+hands 4:7:29
+direction CCW:CW:CW
+current 0:3:1
+move 3732:2160:2529
+
+hands 9:6:25
+direction CW:CCW:CW
+current 2:0:16
+move 3343:2287:2761
+
+hands 7:7:26
+direction CCW:CW:CW
+current 2:0:20
+move 3445:6817:3776
+
+hands 4:13:23
+direction CW:CCW:CCW
+current 3:7:13
+move 2703:2339:2386
+
+hands 4:10:26
+direction CW:CCW:CW
+current 1:9:18
+move 2413:2356:2024
+
+hands 4:8:28
+direction CW:CCW:CW
+current 3:1:21
+move 2050:2343:2297
+
+hands 5:9:26
+direction CCW:CW:CW
+current 4:7:25
+move 2048:2352:2325
+
+hands 6:13:21
+direction CW:CW:CW
+current 2:0:13
+move 2275:2216:2636
+
+hands 9:14:17
+direction CCW:CW:CCW
+current 5:12:8
+move 3868:3178:3064
+
+hands 4:10:26
+direction CW:CW:CCW
+current 0:0:17
+move 3818:2206:3242
+
+hands 5:9:26
+direction CCW:CCW:CCW
+current 0:4:2
+move 3004:3185:2032
+
+hands 8:13:19
+direction CW:CW:CCW
+current 6:7:16
+move 2917:2589:2460
+
+hands 6:10:24
+direction CW:CCW:CW
+current 2:1:10
+move 3138:7498:3365
+
+hands 5:6:29
+direction CCW:CCW:CCW
+current 4:0:9
+move 3844:2620:2252
+
+hands 5:14:21
+direction CW:CCW:CW
+current 0:8:12
+move 3620:2118:2208
+
+hands 6:10:24
+direction CW:CW:CW
+current 1:4:6
+move 3297:3479:2286
+
+hands 6:8:26
+direction CW:CW:CCW
+current 1:4:6
+move 2640:3162:3662
+
+hands 4:5:31
+direction CW:CW:CCW
+current 3:3:18
+move 3042:3987:2199
+
+hands 4:9:27
+direction CW:CCW:CW
+current 3:1:14
+move 2414:2668:2630
+
+hands 6:12:22
+direction CCW:CW:CW
+current 2:0:10
+move 3774:3735:2352
+
+hands 8:4:28
+direction CW:CW:CCW
+current 7:1:6
+move 3802:3583:2843
+
+hands 4:7:29
+direction CW:CW:CCW
+current 1:6:17
+move 3850:2556:2643
+
+hands 5:5:30
+direction CCW:CW:CCW
+current 3:4:4
+move 3807:7180:2558
+
+hands 9:13:18
+direction CW:CW:CW
+current 1:4:17
+move 2446:3874:2174
+
+hands 8:13:19
+direction CCW:CW:CCW
+current 2:12:2
+move 2825:2893:3879
+
+hands 6:7:27
+direction CW:CCW:CW
+current 0:5:25
+move 2833:3172:3514
+
+hands 5:13:22
+direction CCW:CW:CW
+current 2:9:20
+move 3617:3947:2589
+
+hands 8:6:26
+direction CCW:CCW:CW
+current 0:2:18
+move 2224:2460:3264
+
+hands 6:12:22
+direction CW:CCW:CW
+current 0:3:18
+move 2737:2860:2982
+
+hands 7:6:27
+direction CCW:CCW:CCW
+current 5:3:13
+move 3259:3839:3344
+
+hands 8:13:19
+direction CW:CW:CW
+current 4:6:3
+move 2279:2168:2095
+
+hands 4:6:30
+direction CCW:CW:CW
+current 3:5:13
+move 3916:2870:2664
+
+hands 4:6:30
+direction CW:CW:CCW
+current 2:1:25
+move 2887:4838:3784
+
+hands 6:4:30
+direction CCW:CCW:CW
+current 5:3:13
+move 2244:3887:2868
+
+hands 8:4:28
+direction CCW:CW:CW
+current 1:2:27
+move 3116:3069:2924
+
+hands 8:9:23
+direction CW:CW:CW
+current 5:6:11
+move 2186:3636:2443
+
+hands 8:10:22
+direction CW:CCW:CW
+current 0:3:2
+move 2870:2580:3724
+
+hands 9:4:27
+direction CW:CCW:CW
+current 6:0:13
+move 2867:2506:3665
+
+hands 9:5:26
+direction CW:CW:CW
+current 8:4:3
+move 2934:3269:2788
+
+hands 4:5:31
+direction CCW:CCW:CW
+current 1:2:20
+move 2196:3467:3510
+
+hands 9:6:25
+direction CW:CCW:CCW
+current 5:4:5
+move 2136:3222:2455
+
+hands 7:10:23
+direction CW:CCW:CW
+current 3:4:0
+move 2948:3956:2947
+
+hands 6:13:21
+direction CCW:CW:CW
+current 3:11:15
+move 2545:6785:3752
+
+hands 4:12:24
+direction CCW:CW:CCW
+current 1:6:12
+move 2499:3410:3096
+
+hands 9:10:21
+direction CCW:CCW:CCW
+current 1:8:19
+move 2034:2920:3554
+
+hands 8:6:26
+direction CW:CW:CW
+current 7:5:8
+move 2072:3359:2800
+
+hands 4:9:27
+direction CCW:CCW:CW
+current 3:3:15
+move 3550:3512:3243
+
+hands 9:9:22
+direction CW:CW:CCW
+current 2:2:3
+move 2955:3309:3205
+
+hands 8:9:23
+direction CW:CCW:CW
+current 2:5:9
+move 3394:3621:2255
+
+hands 4:13:23
+direction CW:CW:CW
+current 1:2:17
+move 3755:3100:3480
+
+hands 8:9:23
+direction CW:CCW:CW
+current 1:8:5
+move 2593:2661:2058
+
+hands 9:4:27
+direction CW:CCW:CW
+current 1:2:0
+move 3699:2155:2508
+
+hands 4:7:29
+direction CW:CW:CW
+current 2:1:15
+move 2281:4740:2608
+
+hands 7:9:24
+direction CW:CW:CW
+current 4:5:11
+move 2619:3036:2771
+
+hands 9:7:24
+direction CCW:CCW:CW
+current 4:2:7
+move 3772:2265:2404
+
+hands 8:8:24
+direction CW:CCW:CW
+current 6:0:19
+move 3703:3489:2086
+
+hands 5:10:25
+direction CW:CCW:CW
+current 2:2:6
+move 2323:3704:3731
+
+hands 8:7:25
+direction CW:CW:CCW
+current 7:0:6
+move 2211:2668:3595
+
+hands 9:13:18
+direction CW:CCW:CCW
+current 6:9:13
+move 2680:3374:3288
+
+hands 5:13:22
+direction CCW:CW:CCW
+current 0:10:7
+move 3319:3000:3729
+
+hands 5:6:29
+direction CCW:CCW:CCW
+current 2:5:3
+move 2012:3269:3851
+
+hands 6:5:29
+direction CCW:CCW:CW
+current 4:2:18
+move 2407:3694:3007
+
+hands 8:7:25
+direction CW:CW:CCW
+current 5:5:17
+move 3860:4409:3419
+
+hands 7:8:25
+direction CCW:CCW:CCW
+current 1:1:13
+move 3728:3267:3935
+
+hands 9:13:18
+direction CW:CCW:CW
+current 2:8:0
+move 3066:2032:3237
+
+hands 8:11:21
+direction CCW:CCW:CCW
+current 0:10:9
+move 2149:3103:2795
+
+hands 4:7:29
+direction CW:CW:CCW
+current 1:0:27
+move 3796:3705:3674
+
+hands 5:14:21
+direction CW:CW:CW
+current 4:1:6
+move 2525:2763:2788
+
+hands 8:6:26
+direction CW:CW:CW
+current 7:1:11
+move 3819:3982:2819
+
+hands 7:12:21
+direction CW:CCW:CCW
+current 0:5:2
+move 3855:2320:2191
+
+hands 6:7:27
+direction CCW:CCW:CCW
+current 1:2:17
+move 2395:3757:2552
+
+hands 6:8:26
+direction CCW:CCW:CCW
+current 4:3:25
+move 3519:3150:2735
+
+hands 4:4:32
+direction CW:CW:CW
+current 1:0:8
+move 3588:4124:3931
+
+hands 4:7:29
+direction CW:CW:CW
+current 2:1:12
+move 3025:3575:2727
+
+hands 8:12:20
+direction CW:CCW:CW
+current 0:5:8
+move 3280:2224:2633
+
+hands 9:5:26
+direction CW:CW:CW
+current 4:3:12
+move 2634:3183:2108
+
+hands 4:11:25
+direction CW:CCW:CCW
+current 3:6:9
+move 2101:2044:2549
+
+hands 9:7:24
+direction CCW:CCW:CCW
+current 8:3:3
+move 3834:3370:2334
+
+hands 6:6:28
+direction CW:CW:CCW
+current 0:4:10
+move 2415:2487:3779
+
+hands 6:10:24
+direction CW:CCW:CW
+current 1:9:0
+move 3500:3352:3429
+
+hands 9:7:24
+direction CW:CW:CW
+current 4:6:20
+move 3268:3779:3445
+
+hands 7:12:21
+direction CCW:CW:CW
+current 6:9:15
+move 3516:2562:2279
+
+hands 6:6:6
+direction CW:CW:CW
+current 1:1:1
+move 40:40:40
+
+hands 10:10:10
+direction CW:CW:CW
+current 9:0:5
+move 1:0:0
+
+hands 3:3:3
+direction CW:CCW:CW
+current 2:0:1
+move 1:1:1
+
+hands 5:7:4
+direction CW:CW:CW
+current 4:6:3
+move 1:1:1
+
+hands 6:8:12
+direction CW:CCW:CW
+current 2:4:8
+move 9:7:4
+
+hands 6:8:12
+direction CW:CCW:CW
+current 1:2:2
+move 10:12:15
+
+hands 6:8:12
+direction CW:CCW:CW
+current 1:2:2
+move 10:12:20
+
+hands 4:5:7
+direction CCW:CCW:CCW
+current 0:0:0
+move 3:5:7
+
+hands 5:7:9
+direction CW:CCW:CW
+current 0:0:0
+move 2:8:11
+
+hands 8:8:8
+direction CW:CCW:CW
+current 0:2:4
+move 16:16:16
